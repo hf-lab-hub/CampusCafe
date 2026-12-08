@@ -14,6 +14,7 @@ import MenuCard from '../components/MenuCard';
 export default function Index() {
 
   const menuItems = [
+
     {
       id: '1',
       name: 'Burger',
